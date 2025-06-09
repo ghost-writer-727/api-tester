@@ -80,6 +80,10 @@ class Settings{
      * Enqueue admin scripts
      */
     public function admin_enqueue_scripts() {
+        if( ! is_admin() || $_GET['page'] !== Main::SLUG || ! current_user_can('manage_options') ){
+            return;
+        }
+
         $path = Main::DIR . '/includes/assets/';
         $url = Main::get_dir_url() . '/includes/assets/';
         wp_enqueue_style(
