@@ -80,7 +80,7 @@ class Settings{
      * Enqueue admin scripts
      */
     public function admin_enqueue_scripts() {
-        if( ! is_admin() || $_GET['page'] !== Main::SLUG || ! current_user_can('manage_options') ){
+        if( ! is_admin() || !isset($_GET['page']) || $_GET['page'] !== Main::SLUG || ! current_user_can('manage_options') ){
             return;
         }
 

@@ -3,7 +3,7 @@ defined( 'ABSPATH' ) || exit;
 /**
  * Plugin Name: API Tester
  * Description: A plugin to test APIs calls.
- * Version: 0.1.4
+ * Version: 0.1.5
  * Author: Ghostwriter
  */
 
